@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  background-color: green;
+  height: 20vh;
+  color: white;
+  padding-top: 30px;
+  padding-left: 50px;
+  margin-right: 30px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  background-color: red;
+  display: inline-block;
+  width: 50%;
+  height: 50%;
+  font-family: "Sansita Swashed", system-ui;
+}
+
+nav {
+  background-color: aqua;
+  display: inline;
+}
+
+.background {
+  background-image: url("./assets/background.png");
+  height: 80vh;
+  background-repeat: no-repeat;
+  color: white;
+  text-align: center;
+  background-position: center;
+  background-size: cover;
+  padding-top: 200px;
+}
+.background p {
+  background-color: red;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  margin-left: 300px;
+  width: 50%;
+}/*# sourceMappingURL=style.css.map */

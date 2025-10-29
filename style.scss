@@ -1,0 +1,50 @@
+* {
+    margin: 0; // remove o espacamento externo padrao dos navegadores
+    padding: 0; // remove prenchiemtn padrao
+    box-sizing: border-box; // inclui padding e bordda no calculo do tamanho
+}
+
+header {
+    background-color: green;
+    height: 20vh;
+    color: white;
+    padding-top: 30px; // top - em cima
+    padding-left: 50px; // left - esquerda
+    margin-right: 30px; // right - direita
+    margin-bottom: 30px; // bottom - embaixo
+}
+
+h2 {
+    background-color: red;
+    display: inline-block; // inline-block eh possivel ajustar altura e tamanho com width e height
+    width: 50%;
+    height: 50%;
+      font-family: "Sansita Swashed", system-ui;
+
+}
+nav{
+    background-color: aqua;
+    display: inline; // inline fica um "contorno" no que ta escrito
+}
+.background{
+ background-image: url("./assets/background.png");
+ height: 80vh;
+ background-repeat: no-repeat;
+ color: white;
+ text-align: center;
+ background-position:center;
+ background-size:cover;
+ padding-top: 200px;
+ 
+p{
+background-color: red;
+margin-top: 30px;
+margin-bottom: 15px;
+margin-left: 300px;
+width: 50%;
+
+}
+
+
+
+}
